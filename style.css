@@ -55,3 +55,59 @@ a{
 
 }
 /* Navar End */
+
+
+
+
+/* Hero/Banner Section Start */
+.banner{
+    height: 90vh;
+
+    background-image: 
+     linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+     ),
+     url("./image/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-content{
+    text-align: center;
+    color: white;
+    max-width: 800px;
+
+}
+
+.banner-content h1{
+    font-weight: 800;
+    margin-bottom: 28px;
+    font-size: 70px;
+}
+
+ .banner-content p{
+    line-height: 1.6;
+    margin-bottom: 40px;
+    font-size: 22px;
+    
+ }
+
+ .banner-content .hero-button{
+    margin-top: 300px;
+    padding: 20px 50px;
+    font-size: 24px;
+ }
+/* Hero/Banner Section End */
+
+
+
+
+/* "Meet The Speaker" Section Start */
+
+/* "Meet The Speaker" Section End */

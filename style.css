@@ -9,6 +9,12 @@ img{
 }
 /* Reset Style End*/
 
+
+
+
+
+
+
 /* Common Style Start */
 .common-button{
     background-color: #1D4ED8;
@@ -20,7 +26,35 @@ img{
     font-weight: 600;
     cursor: pointer;
 }
+
+.specialist{                      /*"Meet The Speakers" Section*/
+    font-size: 12px;
+    color: #2563ebFF;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.name{                            /*"Meet The Speakers" Section*/
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.375;
+    color: #0d1b2aFF;
+    margin-bottom: 8px;
+}
+
+.career{                         /*"Meet The Speakers" Section*/
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #575757FF;
+}
 /* Common Style End */
+
+
+
+
+
 
 
 /* Navar Start */
@@ -55,6 +89,10 @@ a{
 
 }
 /* Navar End */
+
+
+
+
 
 
 
@@ -108,6 +146,53 @@ a{
 
 
 
-/* "Meet The Speaker" Section Start */
 
+
+
+/* "Meet The Speaker" Section Start */
+.m-t-s-heading{
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 56px;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1.1500000272478377;
+}
+
+.speakers-grid{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.speakers-card img{
+    width: 100%;
+    display: block;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.speakers-card{
+    border: 1px solid rgb(238, 236, 236);
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+}
+
+.card-content{
+    padding: 20px;
+}
 /* "Meet The Speaker" Section End */
+
+
+
+
+
+
+
+
+/* "Secure Your Spot" Section Start  */
+
+/* "Secure Your Spot" Section End  */

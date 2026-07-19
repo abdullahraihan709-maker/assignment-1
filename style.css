@@ -75,7 +75,7 @@ img{
 }
 
 .nav-links{
-        display: flex;
+     display: flex;
      align-items: center;
      gap: 40px;
 }
@@ -345,5 +345,48 @@ a{
 
 
 /* Footer Section Start */
+footer{
+    background-color: #0D1B2A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
 
+.footer-left img{
+    padding: 30px;
+    
+}
+
+
+.footer-left p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.21875;
+    color: #ffffff66;
+    padding: 30px;
+}
+
+
+
+.footer-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.footer-icon-parent{
+    color: rgb(192, 188, 188);
+    
+}
+
+.footer-icon-parent span{
+    padding: 15px;
+}
+
+footer a{
+    padding: 10px;
+}
 /* Footer Section End */

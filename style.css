@@ -195,4 +195,155 @@ a{
 
 /* "Secure Your Spot" Section Start  */
 
+
+.price-section .s-y-s-heading{
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 8px 0;
+    text-align: center;
+}
+.price-section .s-y-s-paragraph{
+    color: #575757FF;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-top: 1px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.price-card-grid{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+
+}
+
+
+.price-card-content{
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    
+    border: 1px solid rgb(238, 236, 236);
+    border-radius: 15px;
+    background-color: white;
+    
+}
+
+.price-card-content button{
+    margin: auto;
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #2563eb;
+    background-color: white;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.price-card-content .pro-button{
+    background-color: #2563eb;
+    color: white;
+}
+
+.price-card-content .contact-button{
+    border: 1px solid black;
+    color: black;
+}
+
+.price-card-content .p-capital{
+    font-size: 13px;
+    font-weight: 600;
+    color: #888888FF;
+    line-height: 1.5;
+}
+
+.price-card-content h2{
+    font-size: 44px;
+    font-weight: 700;
+    color: #0d1b2a;
+    line-height: 1;
+    margin: 6px 0;
+}
+
+.price-card-content .p-small{
+    color: #888888FF;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.price-card-content hr{
+
+    border:none;
+    height:1px;
+    background:#e5e7eb;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.price-card-content ul {
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+.price-card-content li {
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #333333;
+    line-height: 1.5;
+}
+
+.price-card-content li::marker{
+    color: #2563eb;
+}
+
+
+
+
+
+.special{
+    background-color: #0b1b2a;
+    color: white;
+}
+
+.special .p-capital{
+    color: #93c5fd;
+}
+
+.special h2{
+    color: white;
+}
+
+.special .p-small{
+    color: rgba(255,255,255,.7);
+}
+
+.special li{
+    color: #ffffffCC;
+}
+
+.special hr{
+    background: #ffffff1A;
+}
+
+.price-section{
+    padding: 120px 20px;
+}
 /* "Secure Your Spot" Section End  */
+
+
+
+
+
+
+
+/* Footer Section Start */
+
+/* Footer Section End */
